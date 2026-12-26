@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '972547466508'
+export const WHATSAPP_NUMBER = '972552859676'
 export const WHATSAPP_DEFAULT_MSG = 'היי איתי, ראיתי את האתר ורוצה לדבר על איך אפשר לקדם את העסק שלי'
 export const CONTACT_EMAIL = 'itay@itaysolutions.com'
 

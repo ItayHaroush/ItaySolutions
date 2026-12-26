@@ -1,6 +1,6 @@
 // React Components for Modern Portfolio Landing Page
 
-const WHATSAPP_NUMBER = '972547466508';
+const WHATSAPP_NUMBER = '972552859676';
 const WHATSAPP_DEFAULT_MSG = 'היי איתי, ראיתי את האתר ורוצה לדבר על איך אפשר לקדם את העסק שלי';
 const CONTACT_EMAIL = 'itay@itaysolutions.com';
 const getWhatsAppUrl = (msg) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg || WHATSAPP_DEFAULT_MSG)}`;
@@ -666,7 +666,7 @@ ${formData.phone ? `• טלפון: ${formData.phone}` : ''}
 תודה 🚀`;
 
         // בדיקה שהמספר תקין
-        const phoneNumber = '972547466508';
+        const phoneNumber = '972552859676';
         console.log('📱 WhatsApp number:', phoneNumber); // דיבוג
         console.log('💬 Message to send:', message); // דיבוג
 
