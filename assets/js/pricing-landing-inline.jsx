@@ -61,7 +61,7 @@ ${formData.phone ? `• טלפון: ${formData.phone}` : ''}
 
 תודה 🚀`;
 
-        const phoneNumber = '972547466508';
+        const phoneNumber = '972552859676';
         console.log('📱 WhatsApp number:', phoneNumber);
         console.log('💬 Message to send:', message);
 
@@ -128,7 +128,7 @@ ${formData.phone ? `• טלפון: ${formData.phone}` : ''}
             icon: 'bxl-whatsapp',
             title: '<i class="fas fa-comment-dots"></i> וואטסאפ - תגובה מהירה',
             info: 'קבלו הצעת מחיר תוך 24 שעות',
-            link: 'https://wa.me/+972547466508?text=היי איתי! אני מעוניין לשמוע על שירותי הפיתוח שלך',
+            link: 'https://wa.me/+972552859676?text=היי איתי! אני מעוניין לשמוע על שירותי הפיתוח שלך',
             color: '#25D366'
         },
         {

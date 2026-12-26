@@ -50,7 +50,7 @@ ${formData.phone ? `\u2022 \u05D8\u05DC\u05E4\u05D5\u05DF: ${formData.phone}` : 
 \u05D0\u05E9\u05DE\u05D7 \u05DC\u05D9\u05D9\u05E2\u05D5\u05E5 \u05D5\u05E4\u05D2\u05D9\u05E9\u05D4! 
 
 \u05EA\u05D5\u05D3\u05D4 \u{1F680}`;
-    const phoneNumber = "972547466508";
+    const phoneNumber = "972552859676";
     console.log("\u{1F4F1} WhatsApp number:", phoneNumber);
     console.log("\u{1F4AC} Message to send:", message);
     const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
@@ -108,7 +108,7 @@ Phone: +${phoneNumber}`).then(() => {
       icon: "bxl-whatsapp",
       title: '<i class="fas fa-comment-dots"></i> \u05D5\u05D5\u05D0\u05D8\u05E1\u05D0\u05E4 - \u05EA\u05D2\u05D5\u05D1\u05D4 \u05DE\u05D4\u05D9\u05E8\u05D4',
       info: "\u05E7\u05D1\u05DC\u05D5 \u05D4\u05E6\u05E2\u05EA \u05DE\u05D7\u05D9\u05E8 \u05EA\u05D5\u05DA 24 \u05E9\u05E2\u05D5\u05EA",
-      link: "https://wa.me/+972547466508?text=\u05D4\u05D9\u05D9 \u05D0\u05D9\u05EA\u05D9! \u05D0\u05E0\u05D9 \u05DE\u05E2\u05D5\u05E0\u05D9\u05D9\u05DF \u05DC\u05E9\u05DE\u05D5\u05E2 \u05E2\u05DC \u05E9\u05D9\u05E8\u05D5\u05EA\u05D9 \u05D4\u05E4\u05D9\u05EA\u05D5\u05D7 \u05E9\u05DC\u05DA",
+      link: "https://wa.me/+972552859676?text=\u05D4\u05D9\u05D9 \u05D0\u05D9\u05EA\u05D9! \u05D0\u05E0\u05D9 \u05DE\u05E2\u05D5\u05E0\u05D9\u05D9\u05DF \u05DC\u05E9\u05DE\u05D5\u05E2 \u05E2\u05DC \u05E9\u05D9\u05E8\u05D5\u05EA\u05D9 \u05D4\u05E4\u05D9\u05EA\u05D5\u05D7 \u05E9\u05DC\u05DA",
       color: "#25D366"
     },
     {

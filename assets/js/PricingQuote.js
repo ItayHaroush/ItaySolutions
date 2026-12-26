@@ -91,13 +91,14 @@ ${priceLines}
 *זמן ביצוע משוער:* ${pkg.timeline}
 
 אשמח לקבל פרטים נוספים!`;
+        const phoneNumber = '972552859676';
         const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
         window.open(whatsappURL, '_blank');
     };
 
     const handleContactCustom = () => {
         const message = 'היי איתי! מעוניין/ת בפיתוח אתר או מערכת מותאמת אישית לעסק שלי. אשמח לשמוע פרטים ולקבל הצעת מחיר.';
-        const phoneNumber = '972547466508';
+        const phoneNumber = '972552859676';
         const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
         window.open(whatsappURL, '_blank');
     };
